@@ -1,0 +1,14 @@
+
+{% extends "base_tags.html" %}
+
+{% block main %}
+
+<h1>All Tags</h1>
+<ul>
+{% for tag in tags %}
+<li><a href="{{ tag }}/index.html">{{ tag }}</a></li>
+{% endfor %}
+
+{% endblock %}
+</ul>
+
